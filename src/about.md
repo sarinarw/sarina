@@ -13,4 +13,4 @@ and other random topics I'm digging into.
 
 ## Get in Touch
 
-Feel free to reach out on [GitHub](https://github.com/sarinarw).
+Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/sarinawhite/).
